@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "「有設 SSL TLS 加密」與「無加密」會使用不同的連接埠（Port）",
+      "path": "Chinese on the Internet/DNS Resolution/「有設 SSL TLS 加密」與「無加密」會使用不同的連接埠（Port）.md"
+    },
+    {
       "basename": "可以把整個寄收信過程想像成「寄快遞」：DNS 紀錄是「地址簿」、SMTP IMAP 是「運送規則（協議）」、SSL 則是「防拆封的保險箱」",
       "path": "Chinese on the Internet/DNS Resolution/可以把整個寄收信過程想像成「寄快遞」：DNS 紀錄是「地址簿」、SMTP IMAP 是「運送規則（協議）」、SSL 則是「防拆封的保險箱」.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "SAN 憑證（Subject Alternative Name，主體別名憑證）",
       "path": "Chinese on the Internet/SSLCA/SAN 憑證（Subject Alternative Name，主體別名憑證）.md"
-    },
-    {
-      "basename": "Renew Reissue Replace Revoke 新申請",
-      "path": "Chinese on the Internet/SSLCA/Renew Reissue Replace Revoke 新申請.md"
     }
   ],
   "omittedPaths": [
