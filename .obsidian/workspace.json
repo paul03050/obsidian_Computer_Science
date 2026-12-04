@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Chinese on the Internet/Host Installation/Plesk 在安裝 SSL 憑證時，可能已經能夠取得或自動處理 CA 憑證鏈（Certificate Chain），因此不一定需要客戶另外上傳.md",
+                "file": "Chinese on the Internet/DNS Resolution/MX 3 種常見的 DNS 設定情境範例.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Plesk 在安裝 SSL 憑證時，可能已經能夠取得或自動處理 CA 憑證鏈（Certificate Chain），因此不一定需要客戶另外上傳"
+              "title": "MX 3 種常見的 DNS 設定情境範例"
             }
           }
         ]
@@ -220,8 +220,10 @@
   },
   "active": "c5062611f726e331",
   "lastOpenFiles": [
-    "Chinese on the Internet/SSLCA/網路中文（Net-Chinese）的 Plesk 主機手動申請流程，與使用 Google Trust Services（GTS）的主要差異.md",
+    "Chinese on the Internet/DNS Resolution/DNS MX 郵件交換記錄（Mail Exchange Record）.md",
+    "Chinese on the Internet/DNS Resolution/MX 3 種常見的 DNS 設定情境範例.md",
     "Chinese on the Internet/Host Installation/Plesk 在安裝 SSL 憑證時，可能已經能夠取得或自動處理 CA 憑證鏈（Certificate Chain），因此不一定需要客戶另外上傳.md",
+    "Chinese on the Internet/SSLCA/網路中文（Net-Chinese）的 Plesk 主機手動申請流程，與使用 Google Trust Services（GTS）的主要差異.md",
     "Chinese on the Internet/SSLCA/OpenSSL.md",
     "Chinese on the Internet/SSLCA/Plesk 的處理方式更聰明，它完全不需要你動手去「複製貼上」或「下指令轉檔」.md",
     "Chinese on the Internet/SSLCA/Nginx 在處理憑證鏈（Certificate Chain）時最特別、也最容易出錯的地方.md",
@@ -244,8 +246,6 @@
     "Chinese on the Internet/SSLCA/客戶聯絡信箱 網路中文會員信箱 域名註冊人信箱.md",
     "Chinese on the Internet/Assignment, Transfer, and Data Modification/轉移鎖（Registrar Lock／Transfer Lock）.md",
     "Chinese on the Internet/Assignment, Transfer, and Data Modification/網域名稱讓渡（所有權轉移）」的標準作業流程（SOP）以及操作上的疑難雜症。.md",
-    "Chinese on the Internet/DNS Resolution/Name Server Lookup.md",
-    "Chinese on the Internet/Basic Knowledge/「域名狀態」（Domain Status）.md",
     "Chinese on the Internet/Assignment, Transfer, and Data Modification",
     "Chinese on the Internet/prompt",
     "Chinese on the Internet/Host Installation",

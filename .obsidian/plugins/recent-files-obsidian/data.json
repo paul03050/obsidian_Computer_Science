@@ -1,6 +1,14 @@
 {
   "recentFiles": [
     {
+      "basename": "MX 3 種常見的 DNS 設定情境範例",
+      "path": "Chinese on the Internet/DNS Resolution/MX 3 種常見的 DNS 設定情境範例.md"
+    },
+    {
+      "basename": "DNS MX 郵件交換記錄（Mail Exchange Record）",
+      "path": "Chinese on the Internet/DNS Resolution/DNS MX 郵件交換記錄（Mail Exchange Record）.md"
+    },
+    {
       "basename": "Plesk 在安裝 SSL 憑證時，可能已經能夠取得或自動處理 CA 憑證鏈（Certificate Chain），因此不一定需要客戶另外上傳",
       "path": "Chinese on the Internet/Host Installation/Plesk 在安裝 SSL 憑證時，可能已經能夠取得或自動處理 CA 憑證鏈（Certificate Chain），因此不一定需要客戶另外上傳.md"
     },
@@ -137,10 +145,6 @@
       "path": "Chinese on the Internet/DNS Resolution/Glue IP（膠合紀錄 IP）.md"
     },
     {
-      "basename": "DNS MX 郵件交換記錄（Mail Exchange Record）",
-      "path": "Chinese on the Internet/DNS Resolution/DNS MX 郵件交換記錄（Mail Exchange Record）.md"
-    },
-    {
       "basename": "DNS SRV（Service）紀錄",
       "path": "Chinese on the Internet/DNS Resolution/DNS SRV（Service）紀錄.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "網域名稱（Domain Name）的結構是由右往左層層分級",
       "path": "Chinese on the Internet/Basic Knowledge/網域名稱（Domain Name）的結構是由右往左層層分級.md"
-    },
-    {
-      "basename": "網域移轉（Domain Transfer）",
-      "path": "Chinese on the Internet/Basic Knowledge/網域移轉（Domain Transfer）.md"
     }
   ],
   "omittedPaths": [
