@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "Winmail Server 安裝 SSL 憑證的核心關鍵是：憑證網域必須申請 www.example.com（而不是只申請 example.com）",
+      "path": "Chinese on the Internet/DNS Resolution/Winmail Server 安裝 SSL 憑證的核心關鍵是：憑證網域必須申請 www.example.com（而不是只申請 example.com）.md"
+    },
+    {
       "basename": "MX 3 種常見的 DNS 設定情境範例",
       "path": "Chinese on the Internet/DNS Resolution/MX 3 種常見的 DNS 設定情境範例.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "Sectigo Root R46 USERTrust (含 CAOV36)",
       "path": "Chinese on the Internet/SSLCA/Sectigo Root R46 USERTrust (含 CAOV36).md"
-    },
-    {
-      "basename": "網域名稱（Domain Name）的結構是由右往左層層分級",
-      "path": "Chinese on the Internet/Basic Knowledge/網域名稱（Domain Name）的結構是由右往左層層分級.md"
     }
   ],
   "omittedPaths": [
