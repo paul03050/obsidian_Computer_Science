@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Chinese on the Internet/DNS Resolution/Winmail Server 安裝 SSL 憑證的核心關鍵是：憑證網域必須申請 www.example.com（而不是只申請 example.com）.md",
+                "file": "Chinese on the Internet/DNS Resolution/可以把整個寄收信過程想像成「寄快遞」：DNS 紀錄是「地址簿」、SMTP IMAP 是「運送規則（協議）」、SSL 則是「防拆封的保險箱」.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Winmail Server 安裝 SSL 憑證的核心關鍵是：憑證網域必須申請 www.example.com（而不是只申請 example.com）"
+              "title": "可以把整個寄收信過程想像成「寄快遞」：DNS 紀錄是「地址簿」、SMTP IMAP 是「運送規則（協議）」、SSL 則是「防拆封的保險箱」"
             }
           }
         ]
@@ -220,8 +220,9 @@
   },
   "active": "c5062611f726e331",
   "lastOpenFiles": [
-    "Chinese on the Internet/DNS Resolution/MX 3 種常見的 DNS 設定情境範例.md",
     "Chinese on the Internet/DNS Resolution/Winmail Server 安裝 SSL 憑證的核心關鍵是：憑證網域必須申請 www.example.com（而不是只申請 example.com）.md",
+    "Chinese on the Internet/DNS Resolution/可以把整個寄收信過程想像成「寄快遞」：DNS 紀錄是「地址簿」、SMTP IMAP 是「運送規則（協議）」、SSL 則是「防拆封的保險箱」.md",
+    "Chinese on the Internet/DNS Resolution/MX 3 種常見的 DNS 設定情境範例.md",
     "Chinese on the Internet/DNS Resolution/DNS MX 郵件交換記錄（Mail Exchange Record）.md",
     "Chinese on the Internet/Host Installation/Plesk 在安裝 SSL 憑證時，可能已經能夠取得或自動處理 CA 憑證鏈（Certificate Chain），因此不一定需要客戶另外上傳.md",
     "Chinese on the Internet/SSLCA/網路中文（Net-Chinese）的 Plesk 主機手動申請流程，與使用 Google Trust Services（GTS）的主要差異.md",
@@ -245,7 +246,6 @@
     "Chinese on the Internet/Host Installation/PKCS7 File（.p7b／.p7c）.md",
     "Chinese on the Internet/Host Installation/Plesk 管理員聯絡信箱（Administrator Email）.md",
     "Chinese on the Internet/SSLCA/客戶聯絡信箱 網路中文會員信箱 域名註冊人信箱.md",
-    "Chinese on the Internet/Assignment, Transfer, and Data Modification/轉移鎖（Registrar Lock／Transfer Lock）.md",
     "Chinese on the Internet/Assignment, Transfer, and Data Modification",
     "Chinese on the Internet/prompt",
     "Chinese on the Internet/Host Installation",

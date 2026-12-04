@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "可以把整個寄收信過程想像成「寄快遞」：DNS 紀錄是「地址簿」、SMTP IMAP 是「運送規則（協議）」、SSL 則是「防拆封的保險箱」",
+      "path": "Chinese on the Internet/DNS Resolution/可以把整個寄收信過程想像成「寄快遞」：DNS 紀錄是「地址簿」、SMTP IMAP 是「運送規則（協議）」、SSL 則是「防拆封的保險箱」.md"
+    },
+    {
       "basename": "Winmail Server 安裝 SSL 憑證的核心關鍵是：憑證網域必須申請 www.example.com（而不是只申請 example.com）",
       "path": "Chinese on the Internet/DNS Resolution/Winmail Server 安裝 SSL 憑證的核心關鍵是：憑證網域必須申請 www.example.com（而不是只申請 example.com）.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "Renew Reissue Replace Revoke 新申請",
       "path": "Chinese on the Internet/SSLCA/Renew Reissue Replace Revoke 新申請.md"
-    },
-    {
-      "basename": "Sectigo Root R46 USERTrust (含 CAOV36)",
-      "path": "Chinese on the Internet/SSLCA/Sectigo Root R46 USERTrust (含 CAOV36).md"
     }
   ],
   "omittedPaths": [
