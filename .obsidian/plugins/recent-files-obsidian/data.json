@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "Windows Server 2022 系統與網站建置實務",
+      "path": "Chinese on the Internet/book/Windows Server 2022 系統與網站建置實務.md"
+    },
+    {
       "basename": "「有設 SSL TLS 加密」與「無加密」會使用不同的連接埠（Port）",
       "path": "Chinese on the Internet/DNS Resolution/「有設 SSL TLS 加密」與「無加密」會使用不同的連接埠（Port）.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "TLS SSL 與 S MIME 的核心差異",
       "path": "Chinese on the Internet/SSLCA/TLS SSL 與 S MIME 的核心差異.md"
-    },
-    {
-      "basename": "SAN 憑證（Subject Alternative Name，主體別名憑證）",
-      "path": "Chinese on the Internet/SSLCA/SAN 憑證（Subject Alternative Name，主體別名憑證）.md"
     }
   ],
   "omittedPaths": [

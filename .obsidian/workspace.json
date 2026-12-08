@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Chinese on the Internet/DNS Resolution/「有設 SSL TLS 加密」與「無加密」會使用不同的連接埠（Port）.md",
+                "file": "Chinese on the Internet/book/Windows Server 2022 系統與網站建置實務.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "「有設 SSL TLS 加密」與「無加密」會使用不同的連接埠（Port）"
+              "title": "Windows Server 2022 系統與網站建置實務"
             }
           }
         ]
@@ -90,8 +90,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "4130fb8e05580919",
@@ -220,8 +219,10 @@
   },
   "active": "c5062611f726e331",
   "lastOpenFiles": [
-    "Chinese on the Internet/DNS Resolution/可以把整個寄收信過程想像成「寄快遞」：DNS 紀錄是「地址簿」、SMTP IMAP 是「運送規則（協議）」、SSL 則是「防拆封的保險箱」.md",
     "Chinese on the Internet/DNS Resolution/「有設 SSL TLS 加密」與「無加密」會使用不同的連接埠（Port）.md",
+    "Chinese on the Internet/book/Windows Server 2022 系統與網站建置實務.md",
+    "Chinese on the Internet/book",
+    "Chinese on the Internet/DNS Resolution/可以把整個寄收信過程想像成「寄快遞」：DNS 紀錄是「地址簿」、SMTP IMAP 是「運送規則（協議）」、SSL 則是「防拆封的保險箱」.md",
     "Chinese on the Internet/DNS Resolution/Winmail Server 安裝 SSL 憑證的核心關鍵是：憑證網域必須申請 www.example.com（而不是只申請 example.com）.md",
     "Chinese on the Internet/DNS Resolution/MX 3 種常見的 DNS 設定情境範例.md",
     "Chinese on the Internet/DNS Resolution/DNS MX 郵件交換記錄（Mail Exchange Record）.md",
@@ -245,7 +246,6 @@
     "Chinese on the Internet/Host Installation/PRIVATE KEY INFO !.txt.md",
     "Chinese on the Internet/Host Installation/Plesk 憑證安裝與管理指南.md",
     "Chinese on the Internet/Host Installation/PKCS7 File（.p7b／.p7c）.md",
-    "Chinese on the Internet/Host Installation/Plesk 管理員聯絡信箱（Administrator Email）.md",
     "Chinese on the Internet/Assignment, Transfer, and Data Modification",
     "Chinese on the Internet/prompt",
     "Chinese on the Internet/Host Installation",
@@ -254,7 +254,6 @@
     "Chinese on the Internet/Frequently Visited Websites",
     "Chinese on the Internet/Change Member or Domain Information",
     "Chinese on the Internet/Basic Knowledge",
-    "Chinese on the Internet",
-    "kaspa"
+    "Chinese on the Internet"
   ]
 }
