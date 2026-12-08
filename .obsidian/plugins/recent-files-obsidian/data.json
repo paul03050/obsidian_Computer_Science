@@ -5,6 +5,90 @@
       "path": "Chinese on the Internet/book/Windows Server 2022 系統與網站建置實務.md"
     },
     {
+      "basename": "Apache 走的是「模組化、功能切分明確」的傳統路線；而 Nginx 走的是「極簡、高效能、設定集中」的現代路線",
+      "path": "Chinese on the Internet/SSLCA/Apache 走的是「模組化、功能切分明確」的傳統路線；而 Nginx 走的是「極簡、高效能、設定集中」的現代路線.md"
+    },
+    {
+      "basename": "網路中文（Net-Chinese）的 Plesk 主機手動申請流程，與使用 Google Trust Services（GTS）的主要差異",
+      "path": "Chinese on the Internet/SSLCA/網路中文（Net-Chinese）的 Plesk 主機手動申請流程，與使用 Google Trust Services（GTS）的主要差異.md"
+    },
+    {
+      "basename": "電話驗證（Callback）",
+      "path": "Chinese on the Internet/SSLCA/電話驗證（Callback）.md"
+    },
+    {
+      "basename": "部署 SSL TLS 網路安全憑證",
+      "path": "Chinese on the Internet/SSLCA/部署 SSL TLS 網路安全憑證.md"
+    },
+    {
+      "basename": "客戶聯絡信箱 網路中文會員信箱 域名註冊人信箱",
+      "path": "Chinese on the Internet/SSLCA/客戶聯絡信箱 網路中文會員信箱 域名註冊人信箱.md"
+    },
+    {
+      "basename": "Sectigo Root R46 USERTrust (含 CAOV36)",
+      "path": "Chinese on the Internet/SSLCA/Sectigo Root R46 USERTrust (含 CAOV36).md"
+    },
+    {
+      "basename": "StoreID（Validation Team）進行電話照會（Callback）或查詢預審（Pre-vetting）進度時，通常需要提供這組原廠編號。",
+      "path": "Chinese on the Internet/SSLCA/StoreID（Validation Team）進行電話照會（Callback）或查詢預審（Pre-vetting）進度時，通常需要提供這組原廠編號。.md"
+    },
+    {
+      "basename": "SSL TLS 憑證運作原理與需求",
+      "path": "Chinese on the Internet/SSLCA/SSL TLS 憑證運作原理與需求.md"
+    },
+    {
+      "basename": "SSL 憑證鏈（Certificate Chain）的核心概念",
+      "path": "Chinese on the Internet/SSLCA/SSL 憑證鏈（Certificate Chain）的核心概念.md"
+    },
+    {
+      "basename": "SSL 憑證（SSL Certificate）",
+      "path": "Chinese on the Internet/SSLCA/SSL 憑證（SSL Certificate）.md"
+    },
+    {
+      "basename": "IIS（Windows 網頁伺服器）之所以需要用轉檔程式，最核心的原因在於 Windows 系統與 Linux 系統對於憑證儲存的「設計邏輯」完全不同",
+      "path": "Chinese on the Internet/SSLCA/IIS（Windows 網頁伺服器）之所以需要用轉檔程式，最核心的原因在於 Windows 系統與 Linux 系統對於憑證儲存的「設計邏輯」完全不同.md"
+    },
+    {
+      "basename": "CA Bundle 通常主要包含一張或多張中繼憑證（Intermediate Certificates）",
+      "path": "Chinese on the Internet/SSLCA/CA Bundle 通常主要包含一張或多張中繼憑證（Intermediate Certificates）.md"
+    },
+    {
+      "basename": "cert 和 .crt實質上代表相同的東西，兩者都代表「憑證（Certificate）」本身",
+      "path": "Chinese on the Internet/SSLCA/cert 和 .crt實質上代表相同的東西，兩者都代表「憑證（Certificate）」本身.md"
+    },
+    {
+      "basename": "io 透過自動串接系統來核發憑證",
+      "path": "Chinese on the Internet/SSLCA/io 透過自動串接系統來核發憑證.md"
+    },
+    {
+      "basename": "NC-ACME 自動換證系統",
+      "path": "Chinese on the Internet/SSLCA/NC-ACME 自動換證系統.md"
+    },
+    {
+      "basename": "OpenSSL",
+      "path": "Chinese on the Internet/SSLCA/OpenSSL.md"
+    },
+    {
+      "basename": "Plesk 的處理方式更聰明，它完全不需要你動手去「複製貼上」或「下指令轉檔」",
+      "path": "Chinese on the Internet/SSLCA/Plesk 的處理方式更聰明，它完全不需要你動手去「複製貼上」或「下指令轉檔」.md"
+    },
+    {
+      "basename": "SAN（多網域）憑證最核心的差異",
+      "path": "Chinese on the Internet/SSLCA/SAN（多網域）憑證最核心的差異.md"
+    },
+    {
+      "basename": "Sectigo SSL 憑證有效期限縮短公告命名",
+      "path": "Chinese on the Internet/SSLCA/Sectigo SSL 憑證有效期限縮短公告命名.md"
+    },
+    {
+      "basename": "Sectigo／UserTrust 憑證體系中的 CA 憑證",
+      "path": "Chinese on the Internet/SSLCA/Sectigo／UserTrust 憑證體系中的 CA 憑證.md"
+    },
+    {
+      "basename": "TLS SSL 與 S MIME 的核心差異",
+      "path": "Chinese on the Internet/SSLCA/TLS SSL 與 S MIME 的核心差異.md"
+    },
+    {
       "basename": "「有設 SSL TLS 加密」與「無加密」會使用不同的連接埠（Port）",
       "path": "Chinese on the Internet/DNS Resolution/「有設 SSL TLS 加密」與「無加密」會使用不同的連接埠（Port）.md"
     },
@@ -29,32 +113,8 @@
       "path": "Chinese on the Internet/Host Installation/Plesk 在安裝 SSL 憑證時，可能已經能夠取得或自動處理 CA 憑證鏈（Certificate Chain），因此不一定需要客戶另外上傳.md"
     },
     {
-      "basename": "網路中文（Net-Chinese）的 Plesk 主機手動申請流程，與使用 Google Trust Services（GTS）的主要差異",
-      "path": "Chinese on the Internet/SSLCA/網路中文（Net-Chinese）的 Plesk 主機手動申請流程，與使用 Google Trust Services（GTS）的主要差異.md"
-    },
-    {
-      "basename": "OpenSSL",
-      "path": "Chinese on the Internet/SSLCA/OpenSSL.md"
-    },
-    {
-      "basename": "Plesk 的處理方式更聰明，它完全不需要你動手去「複製貼上」或「下指令轉檔」",
-      "path": "Chinese on the Internet/SSLCA/Plesk 的處理方式更聰明，它完全不需要你動手去「複製貼上」或「下指令轉檔」.md"
-    },
-    {
       "basename": "Nginx 在處理憑證鏈（Certificate Chain）時最特別、也最容易出錯的地方",
       "path": "Chinese on the Internet/SSLCA/Nginx 在處理憑證鏈（Certificate Chain）時最特別、也最容易出錯的地方.md"
-    },
-    {
-      "basename": "NC-ACME 自動換證系統",
-      "path": "Chinese on the Internet/SSLCA/NC-ACME 自動換證系統.md"
-    },
-    {
-      "basename": "IIS（Windows 網頁伺服器）之所以需要用轉檔程式，最核心的原因在於 Windows 系統與 Linux 系統對於憑證儲存的「設計邏輯」完全不同",
-      "path": "Chinese on the Internet/SSLCA/IIS（Windows 網頁伺服器）之所以需要用轉檔程式，最核心的原因在於 Windows 系統與 Linux 系統對於憑證儲存的「設計邏輯」完全不同.md"
-    },
-    {
-      "basename": "CA Bundle 通常主要包含一張或多張中繼憑證（Intermediate Certificates）",
-      "path": "Chinese on the Internet/SSLCA/CA Bundle 通常主要包含一張或多張中繼憑證（Intermediate Certificates）.md"
     },
     {
       "basename": "FQDN vs Common Name (CN)",
@@ -67,18 +127,6 @@
     {
       "basename": "組織驗證（OV）與延伸驗證（EV）的「預先審查流程」（Organization Pre-vetting）",
       "path": "Chinese on the Internet/SSLCA/組織驗證（OV）與延伸驗證（EV）的「預先審查流程」（Organization Pre-vetting）.md"
-    },
-    {
-      "basename": "io 透過自動串接系統來核發憑證",
-      "path": "Chinese on the Internet/SSLCA/io 透過自動串接系統來核發憑證.md"
-    },
-    {
-      "basename": "StoreID（Validation Team）進行電話照會（Callback）或查詢預審（Pre-vetting）進度時，通常需要提供這組原廠編號。",
-      "path": "Chinese on the Internet/SSLCA/StoreID（Validation Team）進行電話照會（Callback）或查詢預審（Pre-vetting）進度時，通常需要提供這組原廠編號。.md"
-    },
-    {
-      "basename": "電話驗證（Callback）",
-      "path": "Chinese on the Internet/SSLCA/電話驗證（Callback）.md"
     },
     {
       "basename": "為什麼上游 CA 給的跟你們寄的不一樣？",
@@ -109,10 +157,6 @@
       "path": "Chinese on the Internet/Host Installation/Plesk 管理員聯絡信箱（Administrator Email）.md"
     },
     {
-      "basename": "客戶聯絡信箱 網路中文會員信箱 域名註冊人信箱",
-      "path": "Chinese on the Internet/SSLCA/客戶聯絡信箱 網路中文會員信箱 域名註冊人信箱.md"
-    },
-    {
       "basename": "轉移鎖（Registrar Lock／Transfer Lock）",
       "path": "Chinese on the Internet/Assignment, Transfer, and Data Modification/轉移鎖（Registrar Lock／Transfer Lock）.md"
     },
@@ -129,28 +173,8 @@
       "path": "Chinese on the Internet/Basic Knowledge/「域名狀態」（Domain Status）.md"
     },
     {
-      "basename": "SAN（多網域）憑證最核心的差異",
-      "path": "Chinese on the Internet/SSLCA/SAN（多網域）憑證最核心的差異.md"
-    },
-    {
-      "basename": "SSL TLS 憑證運作原理與需求",
-      "path": "Chinese on the Internet/SSLCA/SSL TLS 憑證運作原理與需求.md"
-    },
-    {
-      "basename": "SSL 憑證鏈（Certificate Chain）的核心概念",
-      "path": "Chinese on the Internet/SSLCA/SSL 憑證鏈（Certificate Chain）的核心概念.md"
-    },
-    {
       "basename": "Shopify辨識問題屬於哪個層級：網域註冊、DNS、DNSSEC、SSL，還是網站主機。",
       "path": "Chinese on the Internet/SSLCA/Shopify辨識問題屬於哪個層級：網域註冊、DNS、DNSSEC、SSL，還是網站主機。.md"
-    },
-    {
-      "basename": "SSL 憑證（SSL Certificate）",
-      "path": "Chinese on the Internet/SSLCA/SSL 憑證（SSL Certificate）.md"
-    },
-    {
-      "basename": "Sectigo SSL 憑證有效期限縮短公告命名",
-      "path": "Chinese on the Internet/SSLCA/Sectigo SSL 憑證有效期限縮短公告命名.md"
     },
     {
       "basename": "Domain Name System Security Extensions",
@@ -175,30 +199,6 @@
     {
       "basename": "DNS A 記錄）時，必須指定一個 IP 位址。",
       "path": "Chinese on the Internet/DNS Resolution/DNS A 記錄）時，必須指定一個 IP 位址。.md"
-    },
-    {
-      "basename": "DNS CNAME",
-      "path": "Chinese on the Internet/DNS Resolution/DNS CNAME.md"
-    },
-    {
-      "basename": "前輩可能叫你貼 CNAME 的 Value",
-      "path": "Chinese on the Internet/DNS Resolution/前輩可能叫你貼 CNAME 的 Value.md"
-    },
-    {
-      "basename": "@不是網域名稱",
-      "path": "Chinese on the Internet/DNS Resolution/@不是網域名稱.md"
-    },
-    {
-      "basename": "TXT 記錄",
-      "path": "Chinese on the Internet/DNS Resolution/TXT 記錄.md"
-    },
-    {
-      "basename": "CA Bundle 的內容 Nginx Apache IIS",
-      "path": "Chinese on the Internet/SSLCA/CA Bundle 的內容 Nginx Apache IIS.md"
-    },
-    {
-      "basename": "TLS SSL 與 S MIME 的核心差異",
-      "path": "Chinese on the Internet/SSLCA/TLS SSL 與 S MIME 的核心差異.md"
     }
   ],
   "omittedPaths": [
