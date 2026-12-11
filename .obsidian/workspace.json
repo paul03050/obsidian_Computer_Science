@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Chinese on the Internet/book/Windows Server 2022 系統與網站建置實務.md",
+                "file": "Chinese on the Internet/Assignment, Transfer, and Data Modification/網域名稱讓渡（所有權轉移）」的標準作業流程（SOP）以及操作上的疑難雜症。.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Windows Server 2022 系統與網站建置實務"
+              "title": "網域名稱讓渡（所有權轉移）」的標準作業流程（SOP）以及操作上的疑難雜症。"
             }
           }
         ]
@@ -219,6 +219,7 @@
   },
   "active": "c5062611f726e331",
   "lastOpenFiles": [
+    "Chinese on the Internet/book/Windows Server 2022 系統與網站建置實務.md",
     "Chinese on the Internet/SSLCA/Apache 走的是「模組化、功能切分明確」的傳統路線；而 Nginx 走的是「極簡、高效能、設定集中」的現代路線.md",
     "Chinese on the Internet/SSLCA/網路中文（Net-Chinese）的 Plesk 主機手動申請流程，與使用 Google Trust Services（GTS）的主要差異.md",
     "Chinese on the Internet/SSLCA/電話驗證（Callback）.md",
@@ -240,7 +241,6 @@
     "Chinese on the Internet/SSLCA/Sectigo SSL 憑證有效期限縮短公告命名.md",
     "Chinese on the Internet/SSLCA/Sectigo／UserTrust 憑證體系中的 CA 憑證.md",
     "Chinese on the Internet/SSLCA/TLS SSL 與 S MIME 的核心差異.md",
-    "Chinese on the Internet/book/Windows Server 2022 系統與網站建置實務.md",
     "Chinese on the Internet/DNS Resolution/「有設 SSL TLS 加密」與「無加密」會使用不同的連接埠（Port）.md",
     "Chinese on the Internet/book",
     "Chinese on the Internet/DNS Resolution/可以把整個寄收信過程想像成「寄快遞」：DNS 紀錄是「地址簿」、SMTP IMAP 是「運送規則（協議）」、SSL 則是「防拆封的保險箱」.md",
