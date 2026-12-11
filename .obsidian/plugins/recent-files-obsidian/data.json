@@ -1,12 +1,16 @@
 {
   "recentFiles": [
     {
-      "basename": "網域名稱讓渡（所有權轉移）」的標準作業流程（SOP）以及操作上的疑難雜症。",
-      "path": "Chinese on the Internet/Assignment, Transfer, and Data Modification/網域名稱讓渡（所有權轉移）」的標準作業流程（SOP）以及操作上的疑難雜症。.md"
-    },
-    {
       "basename": "Windows Server 2022 系統與網站建置實務",
       "path": "Chinese on the Internet/book/Windows Server 2022 系統與網站建置實務.md"
+    },
+    {
+      "basename": "數位憑證技術與應用",
+      "path": "Chinese on the Internet/book/數位憑證技術與應用.md"
+    },
+    {
+      "basename": "網域名稱讓渡（所有權轉移）」的標準作業流程（SOP）以及操作上的疑難雜症。",
+      "path": "Chinese on the Internet/Assignment, Transfer, and Data Modification/網域名稱讓渡（所有權轉移）」的標準作業流程（SOP）以及操作上的疑難雜症。.md"
     },
     {
       "basename": "Apache 走的是「模組化、功能切分明確」的傳統路線；而 Nginx 走的是「極簡、高效能、設定集中」的現代路線",
@@ -195,10 +199,6 @@
     {
       "basename": "DNS 記錄 (DNS Records)",
       "path": "Chinese on the Internet/DNS Resolution/DNS 記錄 (DNS Records).md"
-    },
-    {
-      "basename": "DNS A 記錄）時，必須指定一個 IP 位址。",
-      "path": "Chinese on the Internet/DNS Resolution/DNS A 記錄）時，必須指定一個 IP 位址。.md"
     }
   ],
   "omittedPaths": [
