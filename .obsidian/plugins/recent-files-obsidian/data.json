@@ -1,16 +1,16 @@
 {
   "recentFiles": [
     {
-      "basename": "Windows Server 2022 系統與網站建置實務",
-      "path": "Chinese on the Internet/book/Windows Server 2022 系統與網站建置實務.md"
+      "basename": "cert 和 .crt實質上代表相同的東西，兩者都代表「憑證（Certificate）」本身",
+      "path": "Chinese on the Internet/SSLCA/cert 和 .crt實質上代表相同的東西，兩者都代表「憑證（Certificate）」本身.md"
     },
     {
-      "basename": "數位憑證技術與應用",
-      "path": "Chinese on the Internet/book/數位憑證技術與應用.md"
+      "basename": "FQDN vs Common Name (CN)",
+      "path": "Chinese on the Internet/SSLCA/FQDN vs Common Name (CN).md"
     },
     {
-      "basename": "網域名稱讓渡（所有權轉移）」的標準作業流程（SOP）以及操作上的疑難雜症。",
-      "path": "Chinese on the Internet/Assignment, Transfer, and Data Modification/網域名稱讓渡（所有權轉移）」的標準作業流程（SOP）以及操作上的疑難雜症。.md"
+      "basename": "CA Bundle 的內容 Nginx Apache IIS",
+      "path": "Chinese on the Internet/SSLCA/CA Bundle 的內容 Nginx Apache IIS.md"
     },
     {
       "basename": "Apache 走的是「模組化、功能切分明確」的傳統路線；而 Nginx 走的是「極簡、高效能、設定集中」的現代路線",
@@ -29,8 +29,76 @@
       "path": "Chinese on the Internet/SSLCA/部署 SSL TLS 網路安全憑證.md"
     },
     {
+      "basename": "組織驗證（OV）與延伸驗證（EV）的「預先審查流程」（Organization Pre-vetting）",
+      "path": "Chinese on the Internet/SSLCA/組織驗證（OV）與延伸驗證（EV）的「預先審查流程」（Organization Pre-vetting）.md"
+    },
+    {
       "basename": "客戶聯絡信箱 網路中文會員信箱 域名註冊人信箱",
       "path": "Chinese on the Internet/SSLCA/客戶聯絡信箱 網路中文會員信箱 域名註冊人信箱.md"
+    },
+    {
+      "basename": "客戶可以只向網域註冊商購買網域，再自行向 Sectigo 購買 SSL 憑證。網域註冊商和 SSL 憑證供應商不必是同一家公司",
+      "path": "Chinese on the Internet/SSLCA/客戶可以只向網域註冊商購買網域，再自行向 Sectigo 購買 SSL 憑證。網域註冊商和 SSL 憑證供應商不必是同一家公司.md"
+    },
+    {
+      "basename": "常用prompt",
+      "path": "Chinese on the Internet/prompt/常用prompt.md"
+    },
+    {
+      "basename": "「域名狀態」（Domain Status）",
+      "path": "Chinese on the Internet/Basic Knowledge/「域名狀態」（Domain Status）.md"
+    },
+    {
+      "basename": "中華電信經銷體系0800-080-365` 轉接分機",
+      "path": "Chinese on the Internet/Basic Knowledge/中華電信經銷體系0800-080-365` 轉接分機.md"
+    },
+    {
+      "basename": "主機託管、域名、SSL 憑證",
+      "path": "Chinese on the Internet/Basic Knowledge/主機託管、域名、SSL 憑證.md"
+    },
+    {
+      "basename": "台灣網域名稱註冊與管理指南",
+      "path": "Chinese on the Internet/Basic Knowledge/台灣網域名稱註冊與管理指南.md"
+    },
+    {
+      "basename": "域名鎖",
+      "path": "Chinese on the Internet/Basic Knowledge/域名鎖.md"
+    },
+    {
+      "basename": "WHOIS 系統的資料同步通常需要 24 到 48 小時",
+      "path": "Chinese on the Internet/Basic Knowledge/WHOIS 系統的資料同步通常需要 24 到 48 小時.md"
+    },
+    {
+      "basename": "TMCH",
+      "path": "Chinese on the Internet/Basic Knowledge/TMCH.md"
+    },
+    {
+      "basename": "ICANN RAA",
+      "path": "Chinese on the Internet/Basic Knowledge/ICANN RAA.md"
+    },
+    {
+      "basename": "Domain Registrar",
+      "path": "Chinese on the Internet/Basic Knowledge/Domain Registrar.md"
+    },
+    {
+      "basename": "變更註冊人（所有權讓渡",
+      "path": "Chinese on the Internet/Basic Knowledge/變更註冊人（所有權讓渡.md"
+    },
+    {
+      "basename": "修改域名信箱",
+      "path": "Chinese on the Internet/Basic Knowledge/修改域名信箱.md"
+    },
+    {
+      "basename": "數位憑證技術與應用",
+      "path": "Chinese on the Internet/book/數位憑證技術與應用.md"
+    },
+    {
+      "basename": "Windows Server 2022 系統與網站建置實務",
+      "path": "Chinese on the Internet/book/Windows Server 2022 系統與網站建置實務.md"
+    },
+    {
+      "basename": "網域名稱讓渡（所有權轉移）」的標準作業流程（SOP）以及操作上的疑難雜症。",
+      "path": "Chinese on the Internet/Assignment, Transfer, and Data Modification/網域名稱讓渡（所有權轉移）」的標準作業流程（SOP）以及操作上的疑難雜症。.md"
     },
     {
       "basename": "Sectigo Root R46 USERTrust (含 CAOV36)",
@@ -59,10 +127,6 @@
     {
       "basename": "CA Bundle 通常主要包含一張或多張中繼憑證（Intermediate Certificates）",
       "path": "Chinese on the Internet/SSLCA/CA Bundle 通常主要包含一張或多張中繼憑證（Intermediate Certificates）.md"
-    },
-    {
-      "basename": "cert 和 .crt實質上代表相同的東西，兩者都代表「憑證（Certificate）」本身",
-      "path": "Chinese on the Internet/SSLCA/cert 和 .crt實質上代表相同的東西，兩者都代表「憑證（Certificate）」本身.md"
     },
     {
       "basename": "io 透過自動串接系統來核發憑證",
@@ -125,18 +189,6 @@
       "path": "Chinese on the Internet/SSLCA/Nginx 在處理憑證鏈（Certificate Chain）時最特別、也最容易出錯的地方.md"
     },
     {
-      "basename": "FQDN vs Common Name (CN)",
-      "path": "Chinese on the Internet/SSLCA/FQDN vs Common Name (CN).md"
-    },
-    {
-      "basename": "客戶可以只向網域註冊商購買網域，再自行向 Sectigo 購買 SSL 憑證。網域註冊商和 SSL 憑證供應商不必是同一家公司",
-      "path": "Chinese on the Internet/SSLCA/客戶可以只向網域註冊商購買網域，再自行向 Sectigo 購買 SSL 憑證。網域註冊商和 SSL 憑證供應商不必是同一家公司.md"
-    },
-    {
-      "basename": "組織驗證（OV）與延伸驗證（EV）的「預先審查流程」（Organization Pre-vetting）",
-      "path": "Chinese on the Internet/SSLCA/組織驗證（OV）與延伸驗證（EV）的「預先審查流程」（Organization Pre-vetting）.md"
-    },
-    {
       "basename": "為什麼上游 CA 給的跟你們寄的不一樣？",
       "path": "Chinese on the Internet/Host Installation/為什麼上游 CA 給的跟你們寄的不一樣？.md"
     },
@@ -147,58 +199,6 @@
     {
       "basename": "客戶拿到的可能是「單一網站憑證」，而網路中文寄的是「整套信任鏈",
       "path": "Chinese on the Internet/Host Installation/客戶拿到的可能是「單一網站憑證」，而網路中文寄的是「整套信任鏈.md"
-    },
-    {
-      "basename": "PRIVATE KEY INFO !.txt",
-      "path": "Chinese on the Internet/Host Installation/PRIVATE KEY INFO !.txt.md"
-    },
-    {
-      "basename": "Plesk 憑證安裝與管理指南",
-      "path": "Chinese on the Internet/Host Installation/Plesk 憑證安裝與管理指南.md"
-    },
-    {
-      "basename": "PKCS7 File（.p7b／.p7c）",
-      "path": "Chinese on the Internet/Host Installation/PKCS7 File（.p7b／.p7c）.md"
-    },
-    {
-      "basename": "Plesk 管理員聯絡信箱（Administrator Email）",
-      "path": "Chinese on the Internet/Host Installation/Plesk 管理員聯絡信箱（Administrator Email）.md"
-    },
-    {
-      "basename": "轉移鎖（Registrar Lock／Transfer Lock）",
-      "path": "Chinese on the Internet/Assignment, Transfer, and Data Modification/轉移鎖（Registrar Lock／Transfer Lock）.md"
-    },
-    {
-      "basename": "Name Server Lookup",
-      "path": "Chinese on the Internet/DNS Resolution/Name Server Lookup.md"
-    },
-    {
-      "basename": "「域名狀態」（Domain Status）",
-      "path": "Chinese on the Internet/Basic Knowledge/「域名狀態」（Domain Status）.md"
-    },
-    {
-      "basename": "Shopify辨識問題屬於哪個層級：網域註冊、DNS、DNSSEC、SSL，還是網站主機。",
-      "path": "Chinese on the Internet/SSLCA/Shopify辨識問題屬於哪個層級：網域註冊、DNS、DNSSEC、SSL，還是網站主機。.md"
-    },
-    {
-      "basename": "Domain Name System Security Extensions",
-      "path": "Chinese on the Internet/DNS Resolution/Domain Name System Security Extensions.md"
-    },
-    {
-      "basename": "Glue IP（膠合紀錄 IP）",
-      "path": "Chinese on the Internet/DNS Resolution/Glue IP（膠合紀錄 IP）.md"
-    },
-    {
-      "basename": "DNS SRV（Service）紀錄",
-      "path": "Chinese on the Internet/DNS Resolution/DNS SRV（Service）紀錄.md"
-    },
-    {
-      "basename": "幫客戶確認 CNAME 是否設定成功 特定的 DNS 伺服器",
-      "path": "Chinese on the Internet/DNS Resolution/幫客戶確認 CNAME 是否設定成功 特定的 DNS 伺服器.md"
-    },
-    {
-      "basename": "DNS 記錄 (DNS Records)",
-      "path": "Chinese on the Internet/DNS Resolution/DNS 記錄 (DNS Records).md"
     }
   ],
   "omittedPaths": [
