@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Chinese on the Internet/SSLCA/未命名.md",
+                "file": "Chinese on the Internet/DNS Resolution/可以把整個寄收信過程想像成「寄快遞」：DNS 紀錄是「地址簿」、SMTP IMAP 是「運送規則（協議）」、SSL 則是「防拆封的保險箱」.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "未命名"
+              "title": "可以把整個寄收信過程想像成「寄快遞」：DNS 紀錄是「地址簿」、SMTP IMAP 是「運送規則（協議）」、SSL 則是「防拆封的保險箱」"
             }
           }
         ]
@@ -219,8 +219,9 @@
   },
   "active": "c5062611f726e331",
   "lastOpenFiles": [
-    "Chinese on the Internet/SSLCA/cert 和 .crt實質上代表相同的東西，兩者都代表「憑證（Certificate）」本身.md",
+    "Chinese on the Internet/DNS Resolution/幫客戶確認 CNAME 是否設定成功 特定的 DNS 伺服器.md",
     "Chinese on the Internet/SSLCA/未命名.md",
+    "Chinese on the Internet/SSLCA/cert 和 .crt實質上代表相同的東西，兩者都代表「憑證（Certificate）」本身.md",
     "Chinese on the Internet/SSLCA/FQDN vs Common Name (CN).md",
     "Chinese on the Internet/SSLCA/CA Bundle 的內容 Nginx Apache IIS.md",
     "Chinese on the Internet/SSLCA/Apache 走的是「模組化、功能切分明確」的傳統路線；而 Nginx 走的是「極簡、高效能、設定集中」的現代路線.md",
@@ -244,7 +245,6 @@
     "Chinese on the Internet/Basic Knowledge/修改域名信箱.md",
     "Chinese on the Internet/book/數位憑證技術與應用.md",
     "Chinese on the Internet/book/Windows Server 2022 系統與網站建置實務.md",
-    "Chinese on the Internet/Assignment, Transfer, and Data Modification/網域名稱讓渡（所有權轉移）」的標準作業流程（SOP）以及操作上的疑難雜症。.md",
     "Chinese on the Internet/book",
     "Chinese on the Internet/Assignment, Transfer, and Data Modification",
     "Chinese on the Internet/prompt",

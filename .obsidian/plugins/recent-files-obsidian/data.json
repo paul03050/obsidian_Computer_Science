@@ -1,8 +1,12 @@
 {
   "recentFiles": [
     {
-      "basename": "未命名",
-      "path": "Chinese on the Internet/SSLCA/未命名.md"
+      "basename": "可以把整個寄收信過程想像成「寄快遞」：DNS 紀錄是「地址簿」、SMTP IMAP 是「運送規則（協議）」、SSL 則是「防拆封的保險箱」",
+      "path": "Chinese on the Internet/DNS Resolution/可以把整個寄收信過程想像成「寄快遞」：DNS 紀錄是「地址簿」、SMTP IMAP 是「運送規則（協議）」、SSL 則是「防拆封的保險箱」.md"
+    },
+    {
+      "basename": "幫客戶確認 CNAME 是否設定成功 特定的 DNS 伺服器",
+      "path": "Chinese on the Internet/DNS Resolution/幫客戶確認 CNAME 是否設定成功 特定的 DNS 伺服器.md"
     },
     {
       "basename": "cert 和 .crt實質上代表相同的東西，兩者都代表「憑證（Certificate）」本身",
@@ -167,10 +171,6 @@
     {
       "basename": "「有設 SSL TLS 加密」與「無加密」會使用不同的連接埠（Port）",
       "path": "Chinese on the Internet/DNS Resolution/「有設 SSL TLS 加密」與「無加密」會使用不同的連接埠（Port）.md"
-    },
-    {
-      "basename": "可以把整個寄收信過程想像成「寄快遞」：DNS 紀錄是「地址簿」、SMTP IMAP 是「運送規則（協議）」、SSL 則是「防拆封的保險箱」",
-      "path": "Chinese on the Internet/DNS Resolution/可以把整個寄收信過程想像成「寄快遞」：DNS 紀錄是「地址簿」、SMTP IMAP 是「運送規則（協議）」、SSL 則是「防拆封的保險箱」.md"
     },
     {
       "basename": "Winmail Server 安裝 SSL 憑證的核心關鍵是：憑證網域必須申請 www.example.com（而不是只申請 example.com）",
