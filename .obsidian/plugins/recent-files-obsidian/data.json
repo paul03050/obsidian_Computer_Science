@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "未命名 1",
+      "path": "Chinese on the Internet/Merak/未命名 1.md"
+    },
+    {
       "basename": "未命名",
       "path": "Chinese on the Internet/Merak/未命名.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "MX 3 種常見的 DNS 設定情境範例",
       "path": "Chinese on the Internet/DNS Resolution/MX 3 種常見的 DNS 設定情境範例.md"
-    },
-    {
-      "basename": "DNS MX 郵件交換記錄（Mail Exchange Record）",
-      "path": "Chinese on the Internet/DNS Resolution/DNS MX 郵件交換記錄（Mail Exchange Record）.md"
     }
   ],
   "omittedPaths": [
