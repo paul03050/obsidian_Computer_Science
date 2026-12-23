@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Chinese on the Internet/Merak/客服可以直接使用的介紹話術.md",
+                "file": "Chinese on the Internet/Merak/傳統 VPN 的風險此方案如何透過隱藏網路與驗證來解決問題部署架構與功能計價模式與銷售策略.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -30,7 +30,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "客服可以直接使用的介紹話術"
+              "title": "傳統 VPN 的風險此方案如何透過隱藏網路與驗證來解決問題部署架構與功能計價模式與銷售策略"
             }
           }
         ]
@@ -92,7 +92,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "4130fb8e05580919",
@@ -222,6 +223,7 @@
   "active": "c5062611f726e331",
   "lastOpenFiles": [
     "Chinese on the Internet/Merak/MERAK 的直接成本构成.md",
+    "Chinese on the Internet/Merak/傳統 VPN 的風險此方案如何透過隱藏網路與驗證來解決問題部署架構與功能計價模式與銷售策略.md",
     "Chinese on the Internet/Merak/客服可以直接使用的介紹話術.md",
     "Chinese on the Internet/SSLCA/CSR 裡先放「主網域」與基本組織資訊，其餘網域（含萬用字元、裸域、子網域）主要在 CA 申請頁或主機設定檔的 SAN 補齊.md",
     "Chinese on the Internet/Merak",
@@ -247,7 +249,6 @@
     "Chinese on the Internet/Basic Knowledge/域名鎖.md",
     "Chinese on the Internet/Basic Knowledge/WHOIS 系統的資料同步通常需要 24 到 48 小時.md",
     "Chinese on the Internet/Basic Knowledge/TMCH.md",
-    "Chinese on the Internet/Basic Knowledge/ICANN RAA.md",
     "Chinese on the Internet/book",
     "Chinese on the Internet/Assignment, Transfer, and Data Modification",
     "Chinese on the Internet/prompt",

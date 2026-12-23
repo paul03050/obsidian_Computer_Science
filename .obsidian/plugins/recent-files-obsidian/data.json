@@ -1,12 +1,16 @@
 {
   "recentFiles": [
     {
-      "basename": "客服可以直接使用的介紹話術",
-      "path": "Chinese on the Internet/Merak/客服可以直接使用的介紹話術.md"
+      "basename": "傳統 VPN 的風險此方案如何透過隱藏網路與驗證來解決問題部署架構與功能計價模式與銷售策略",
+      "path": "Chinese on the Internet/Merak/傳統 VPN 的風險此方案如何透過隱藏網路與驗證來解決問題部署架構與功能計價模式與銷售策略.md"
     },
     {
       "basename": "MERAK 的直接成本构成",
       "path": "Chinese on the Internet/Merak/MERAK 的直接成本构成.md"
+    },
+    {
+      "basename": "客服可以直接使用的介紹話術",
+      "path": "Chinese on the Internet/Merak/客服可以直接使用的介紹話術.md"
     },
     {
       "basename": "CSR 裡先放「主網域」與基本組織資訊，其餘網域（含萬用字元、裸域、子網域）主要在 CA 申請頁或主機設定檔的 SAN 補齊",
@@ -195,10 +199,6 @@
     {
       "basename": "Winmail Server 安裝 SSL 憑證的核心關鍵是：憑證網域必須申請 www.example.com（而不是只申請 example.com）",
       "path": "Chinese on the Internet/DNS Resolution/Winmail Server 安裝 SSL 憑證的核心關鍵是：憑證網域必須申請 www.example.com（而不是只申請 example.com）.md"
-    },
-    {
-      "basename": "MX 3 種常見的 DNS 設定情境範例",
-      "path": "Chinese on the Internet/DNS Resolution/MX 3 種常見的 DNS 設定情境範例.md"
     }
   ],
   "omittedPaths": [
