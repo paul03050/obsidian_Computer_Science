@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "MERAK 不只是 VPN，而是重新設計企業的網路存取架構。",
+      "path": "Chinese on the Internet/Merak/MERAK 不只是 VPN，而是重新設計企業的網路存取架構。.md"
+    },
+    {
       "basename": "傳統 VPN 的風險此方案如何透過隱藏網路與驗證來解決問題部署架構與功能計價模式與銷售策略",
       "path": "Chinese on the Internet/Merak/傳統 VPN 的風險此方案如何透過隱藏網路與驗證來解決問題部署架構與功能計價模式與銷售策略.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "「有設 SSL TLS 加密」與「無加密」會使用不同的連接埠（Port）",
       "path": "Chinese on the Internet/DNS Resolution/「有設 SSL TLS 加密」與「無加密」會使用不同的連接埠（Port）.md"
-    },
-    {
-      "basename": "Winmail Server 安裝 SSL 憑證的核心關鍵是：憑證網域必須申請 www.example.com（而不是只申請 example.com）",
-      "path": "Chinese on the Internet/DNS Resolution/Winmail Server 安裝 SSL 憑證的核心關鍵是：憑證網域必須申請 www.example.com（而不是只申請 example.com）.md"
     }
   ],
   "omittedPaths": [
