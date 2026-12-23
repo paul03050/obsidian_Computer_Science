@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Chinese on the Internet/Merak/SMB（中小企業）介紹 MERAK.md",
+                "file": "network/Inbound rules.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -30,7 +30,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "SMB（中小企業）介紹 MERAK"
+              "title": "Inbound rules"
             }
           }
         ]
@@ -222,8 +222,9 @@
   },
   "active": "c5062611f726e331",
   "lastOpenFiles": [
-    "Chinese on the Internet/Merak/MERAK 不只是 VPN，而是重新設計企業的網路存取架構。.md",
     "Chinese on the Internet/Merak/SMB（中小企業）介紹 MERAK.md",
+    "network/Inbound rules.md",
+    "Chinese on the Internet/Merak/MERAK 不只是 VPN，而是重新設計企業的網路存取架構。.md",
     "Chinese on the Internet/Merak/傳統 VPN 的風險此方案如何透過隱藏網路與驗證來解決問題部署架構與功能計價模式與銷售策略.md",
     "Chinese on the Internet/Merak/MERAK 的直接成本构成.md",
     "Chinese on the Internet/Merak/客服可以直接使用的介紹話術.md",
@@ -248,7 +249,6 @@
     "Chinese on the Internet/Basic Knowledge/中華電信經銷體系0800-080-365` 轉接分機.md",
     "Chinese on the Internet/Basic Knowledge/主機託管、域名、SSL 憑證.md",
     "Chinese on the Internet/Basic Knowledge/台灣網域名稱註冊與管理指南.md",
-    "Chinese on the Internet/Basic Knowledge/域名鎖.md",
     "Chinese on the Internet/book",
     "Chinese on the Internet/Assignment, Transfer, and Data Modification",
     "Chinese on the Internet/prompt",

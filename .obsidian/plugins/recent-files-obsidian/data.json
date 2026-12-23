@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "Inbound rules",
+      "path": "network/Inbound rules.md"
+    },
+    {
       "basename": "SMB（中小企業）介紹 MERAK",
       "path": "Chinese on the Internet/Merak/SMB（中小企業）介紹 MERAK.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "Sectigo／UserTrust 憑證體系中的 CA 憑證",
       "path": "Chinese on the Internet/SSLCA/Sectigo／UserTrust 憑證體系中的 CA 憑證.md"
-    },
-    {
-      "basename": "TLS SSL 與 S MIME 的核心差異",
-      "path": "Chinese on the Internet/SSLCA/TLS SSL 與 S MIME 的核心差異.md"
     }
   ],
   "omittedPaths": [
