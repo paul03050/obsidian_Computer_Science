@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "SMB（中小企業）介紹 MERAK",
+      "path": "Chinese on the Internet/Merak/SMB（中小企業）介紹 MERAK.md"
+    },
+    {
       "basename": "MERAK 不只是 VPN，而是重新設計企業的網路存取架構。",
       "path": "Chinese on the Internet/Merak/MERAK 不只是 VPN，而是重新設計企業的網路存取架構。.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "TLS SSL 與 S MIME 的核心差異",
       "path": "Chinese on the Internet/SSLCA/TLS SSL 與 S MIME 的核心差異.md"
-    },
-    {
-      "basename": "「有設 SSL TLS 加密」與「無加密」會使用不同的連接埠（Port）",
-      "path": "Chinese on the Internet/DNS Resolution/「有設 SSL TLS 加密」與「無加密」會使用不同的連接埠（Port）.md"
     }
   ],
   "omittedPaths": [
