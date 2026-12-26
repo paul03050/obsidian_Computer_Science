@@ -1,6 +1,38 @@
 {
   "recentFiles": [
     {
+      "basename": "傳統 VPN 的風險此方案如何透過隱藏網路與驗證來解決問題部署架構與功能計價模式與銷售策略",
+      "path": "Chinese on the Internet/Merak/傳統 VPN 的風險此方案如何透過隱藏網路與驗證來解決問題部署架構與功能計價模式與銷售策略.md"
+    },
+    {
+      "basename": "客服可以直接使用的介紹話術",
+      "path": "Chinese on the Internet/Merak/客服可以直接使用的介紹話術.md"
+    },
+    {
+      "basename": "客戶可以只向網域註冊商購買網域，再自行向 Sectigo 購買 SSL 憑證。網域註冊商和 SSL 憑證供應商不必是同一家公司",
+      "path": "Chinese on the Internet/SSLCA/客戶可以只向網域註冊商購買網域，再自行向 Sectigo 購買 SSL 憑證。網域註冊商和 SSL 憑證供應商不必是同一家公司.md"
+    },
+    {
+      "basename": "「域名狀態」（Domain Status）",
+      "path": "Chinese on the Internet/Basic Knowledge/「域名狀態」（Domain Status）.md"
+    },
+    {
+      "basename": "中華電信經銷體系0800-080-365` 轉接分機",
+      "path": "Chinese on the Internet/Basic Knowledge/中華電信經銷體系0800-080-365` 轉接分機.md"
+    },
+    {
+      "basename": "新通用頂級域名計畫（Next Round gTLD）",
+      "path": "network/新通用頂級域名計畫（Next Round gTLD）.md"
+    },
+    {
+      "basename": "網路埠轉發（Port Forwarding）",
+      "path": "network/網路埠轉發（Port Forwarding）.md"
+    },
+    {
+      "basename": "RESTful APIs",
+      "path": "network/RESTful APIs.md"
+    },
+    {
       "basename": "Inbound rules",
       "path": "network/Inbound rules.md"
     },
@@ -13,16 +45,8 @@
       "path": "Chinese on the Internet/Merak/MERAK 不只是 VPN，而是重新設計企業的網路存取架構。.md"
     },
     {
-      "basename": "傳統 VPN 的風險此方案如何透過隱藏網路與驗證來解決問題部署架構與功能計價模式與銷售策略",
-      "path": "Chinese on the Internet/Merak/傳統 VPN 的風險此方案如何透過隱藏網路與驗證來解決問題部署架構與功能計價模式與銷售策略.md"
-    },
-    {
       "basename": "MERAK 的直接成本构成",
       "path": "Chinese on the Internet/Merak/MERAK 的直接成本构成.md"
-    },
-    {
-      "basename": "客服可以直接使用的介紹話術",
-      "path": "Chinese on the Internet/Merak/客服可以直接使用的介紹話術.md"
     },
     {
       "basename": "CSR 裡先放「主網域」與基本組織資訊，其餘網域（含萬用字元、裸域、子網域）主要在 CA 申請頁或主機設定檔的 SAN 補齊",
@@ -81,20 +105,8 @@
       "path": "Chinese on the Internet/SSLCA/客戶聯絡信箱 網路中文會員信箱 域名註冊人信箱.md"
     },
     {
-      "basename": "客戶可以只向網域註冊商購買網域，再自行向 Sectigo 購買 SSL 憑證。網域註冊商和 SSL 憑證供應商不必是同一家公司",
-      "path": "Chinese on the Internet/SSLCA/客戶可以只向網域註冊商購買網域，再自行向 Sectigo 購買 SSL 憑證。網域註冊商和 SSL 憑證供應商不必是同一家公司.md"
-    },
-    {
       "basename": "常用prompt",
       "path": "Chinese on the Internet/prompt/常用prompt.md"
-    },
-    {
-      "basename": "「域名狀態」（Domain Status）",
-      "path": "Chinese on the Internet/Basic Knowledge/「域名狀態」（Domain Status）.md"
-    },
-    {
-      "basename": "中華電信經銷體系0800-080-365` 轉接分機",
-      "path": "Chinese on the Internet/Basic Knowledge/中華電信經銷體系0800-080-365` 轉接分機.md"
     },
     {
       "basename": "主機託管、域名、SSL 憑證",
@@ -187,18 +199,6 @@
     {
       "basename": "Plesk 的處理方式更聰明，它完全不需要你動手去「複製貼上」或「下指令轉檔」",
       "path": "Chinese on the Internet/SSLCA/Plesk 的處理方式更聰明，它完全不需要你動手去「複製貼上」或「下指令轉檔」.md"
-    },
-    {
-      "basename": "SAN（多網域）憑證最核心的差異",
-      "path": "Chinese on the Internet/SSLCA/SAN（多網域）憑證最核心的差異.md"
-    },
-    {
-      "basename": "Sectigo SSL 憑證有效期限縮短公告命名",
-      "path": "Chinese on the Internet/SSLCA/Sectigo SSL 憑證有效期限縮短公告命名.md"
-    },
-    {
-      "basename": "Sectigo／UserTrust 憑證體系中的 CA 憑證",
-      "path": "Chinese on the Internet/SSLCA/Sectigo／UserTrust 憑證體系中的 CA 憑證.md"
     }
   ],
   "omittedPaths": [
