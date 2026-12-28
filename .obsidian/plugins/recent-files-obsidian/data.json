@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "Active Directory (AD)",
+      "path": "Chinese on the Internet/Merak/Active Directory (AD).md"
+    },
+    {
       "basename": "MERAK 不只是 VPN，而是重新設計企業的網路存取架構。",
       "path": "Chinese on the Internet/Merak/MERAK 不只是 VPN，而是重新設計企業的網路存取架構。.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "OpenSSL",
       "path": "Chinese on the Internet/SSLCA/OpenSSL.md"
-    },
-    {
-      "basename": "Plesk 的處理方式更聰明，它完全不需要你動手去「複製貼上」或「下指令轉檔」",
-      "path": "Chinese on the Internet/SSLCA/Plesk 的處理方式更聰明，它完全不需要你動手去「複製貼上」或「下指令轉檔」.md"
     }
   ],
   "omittedPaths": [
