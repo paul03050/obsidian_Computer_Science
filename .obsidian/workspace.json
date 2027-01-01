@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Chinese on the Internet/Merak/`echo %username%`.md",
+                "file": "Chinese on the Internet/Merak/Active Directory (AD).md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -30,7 +30,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "`echo %username%`"
+              "title": "Active Directory (AD)"
             }
           }
         ]
@@ -221,8 +221,8 @@
   },
   "active": "c5062611f726e331",
   "lastOpenFiles": [
-    "Chinese on the Internet/Merak/Active Directory (AD).md",
     "Chinese on the Internet/Merak/`echo %username%`.md",
+    "Chinese on the Internet/Merak/Active Directory (AD).md",
     "Chinese on the Internet/Merak/MERAK 不只是 VPN，而是重新設計企業的網路存取架構。.md",
     "Chinese on the Internet/Merak/傳統 VPN 的風險此方案如何透過隱藏網路與驗證來解決問題部署架構與功能計價模式與銷售策略.md",
     "Chinese on the Internet/Merak/客服可以直接使用的介紹話術.md",

@@ -1,12 +1,16 @@
 {
   "recentFiles": [
     {
-      "basename": "`echo %username%`",
-      "path": "Chinese on the Internet/Merak/`echo %username%`.md"
+      "basename": "未命名",
+      "path": "Chinese on the Internet/Merak/未命名.md"
     },
     {
       "basename": "Active Directory (AD)",
       "path": "Chinese on the Internet/Merak/Active Directory (AD).md"
+    },
+    {
+      "basename": "`echo %username%`",
+      "path": "Chinese on the Internet/Merak/`echo %username%`.md"
     },
     {
       "basename": "MERAK 不只是 VPN，而是重新設計企業的網路存取架構。",
@@ -195,10 +199,6 @@
     {
       "basename": "io 透過自動串接系統來核發憑證",
       "path": "Chinese on the Internet/SSLCA/io 透過自動串接系統來核發憑證.md"
-    },
-    {
-      "basename": "NC-ACME 自動換證系統",
-      "path": "Chinese on the Internet/SSLCA/NC-ACME 自動換證系統.md"
     }
   ],
   "omittedPaths": [
